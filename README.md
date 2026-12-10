@@ -10,9 +10,9 @@ Entry for the [make.fun](https://make.fun) bounty
 
 ## The story
 
-> I trained six months to run the marathon my brother never finished, and at mile twenty-six I stopped, sat on the curb, and finally understood why he had.
+> I trained six months to run the marathon my brother never finished, and at mile twenty-six I stopped, sat on the curb, and finally understood why he had stopped.
 
-153 characters, no trailing newline. A six-month quest to finish what a
+161 characters, no trailing newline. A six-month quest to finish what a
 brother never finished ends with the narrator stopping at the same mile —
 becoming the brother, and understanding why he stopped. The ending
 reframes the whole quest: finishing was never the point.

@@ -1,13 +1,13 @@
 """One Line, One Whole Story -- R3 entry.
 
-Writes a single 153-character tiny story to entry.txt.
+Writes a single 161-character tiny story to entry.txt.
 Stdlib only. Deterministic: the same bytes on every run.
-Re-runs verified byte-identical (sha256 be6887fe...21cc).
+Re-runs verified byte-identical (sha256 bd5fd163...325d).
 """
 
 import os
 
-STORY = "I trained six months to run the marathon my brother never finished, and at mile twenty-six I stopped, sat on the curb, and finally understood why he had."
+STORY = "I trained six months to run the marathon my brother never finished, and at mile twenty-six I stopped, sat on the curb, and finally understood why he had stopped."
 
 def main():
     if os.path.isdir("/output"):
